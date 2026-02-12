@@ -1,0 +1,2 @@
+# spectraX
+The vit hackethon
